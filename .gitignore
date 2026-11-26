@@ -1,0 +1,6 @@
+.playwright-mcp/
+__pycache__/
+*.pyc
+.env*
+# Local session notes with workspace links; public project notes live in README.md.
+HANDOFF.md
